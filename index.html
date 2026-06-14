@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>អនុវិទ្យាល័យ សន្តិភាព</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* កំណត់ផ្ទៃខាងក្រោយឱ្យពេញអេក្រង់ទូរសព្ទ */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Kantumruy Pro', sans-serif;
+      background: linear-gradient(135deg, #1f4037 0%, #99f2c8 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* ឈ្មោះវេបសាយខាងលើបង្អស់ */
+    .web-branding {
+      margin-bottom: 25px;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 1px;
+      font-size: 18px; /* បង្កើនទំហំអក្សរ */
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      padding: 10px 30px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ប្រអប់ Card ធំជាងមុន និងស្អាតជាងមុន */
+    .profile-card {
+      background-color: white;
+      border-radius: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      max-width: 450px; /* ពង្រីកទំហំទទឹងឱ្យធំ */
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    /* ផ្ទាំង Banner ខាងលើ Card */
+    .header-banner {
+      background: linear-gradient(45deg, #11998e, #38ef7d);
+      height: 140px; /* ពង្រីកកម្ពស់ */
